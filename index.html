@@ -66,7 +66,7 @@ p{margin:0}
 
 /* Header + hero band */
 .band{background:var(--band);color:var(--band-ink)}
-.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding-block:18px}
 .logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;font-size:26px;letter-spacing:.04em;text-transform:uppercase}
 .logo svg{flex:none}
 .topbar{background:#ffffff;border-bottom:4px solid var(--copper)}
@@ -83,6 +83,8 @@ p{margin:0}
 .btn.ghost{border-color:#ffffff40;color:var(--band-ink);background:transparent}
 .btn .was{opacity:.7;text-decoration-thickness:2px}
 .btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+/* On the blue bands a green ring is too faint, so use white there */
+.hero :focus-visible,.contact :focus-visible,footer :focus-visible{outline-color:#ffffff}
 .pipe{height:8px;background:var(--copper)}
 .hero .label{color:var(--on-band-accent)}
 #how{background:var(--tint)}
@@ -166,7 +168,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #ffffff22;padding-top:14px;d
 .fields label{display:grid;gap:6px;font-weight:600;font-size:15px;min-width:0}
 .fields .wide{grid-column:1/-1}
 .opt{font-weight:400;color:var(--muted)}
-.fields input,.fields select,.fields textarea{font:400 16px var(--body);color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:6px;padding:11px 12px;width:100%;min-width:0}
+.fields input,.fields select,.fields textarea{font:400 16px var(--body);color:var(--ink);background:var(--bg);border:1.5px solid var(--muted);border-radius:6px;padding:11px 12px;width:100%;min-width:0}
 .fields input:focus,.fields select:focus,.fields textarea:focus{outline:none;border-color:var(--band);box-shadow:0 0 0 3px var(--copper-soft)}
 .fields input[aria-invalid="true"]{border-color:#c0392b}
 .book .btn{justify-self:start}
